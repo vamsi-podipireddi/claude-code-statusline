@@ -13,7 +13,7 @@ A single-file, dependency-light statusline for [Claude Code](https://claude.com/
 - **model + effort** — current model name and reasoning effort level
 - **context window bar** — continuous two-tone bar, bold percentage, compact token counts (`56k/1M`), color-coded green → amber → red at 50% / 80%
 - **plan usage** — the same 5-hour and weekly rate-limit percentages shown in the claude.ai UI and `/usage`, each with a compact time-until-reset (`· 2h51m`). Appears for Pro/Max subscribers after the first API response in a session; hidden otherwise
-- **caveman badge** — shows the active mode of the [caveman plugin](https://github.com/anthropics/claude-code) flag file if present (harmless to ignore)
+- **caveman badge** — shows the active mode if a caveman-plugin flag file (`~/.claude/.caveman-active`) is present; harmless to ignore otherwise
 
 Design notes:
 
